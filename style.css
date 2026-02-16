@@ -1,0 +1,70 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: red;
+    padding: 15px 40px;
+}
+.navbar img{
+    width: 150px;
+}
+.navlinks li a{
+    text-decoration: none;
+    color: white;
+}
+.navlinks li{
+    list-style: none;
+    display: inline-block;
+    margin-right: 50px;
+
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 60px;
+
+}
+header img{
+    width: 500px;
+}
+.text{
+    width: 50%;
+}
+.btn{
+    margin-left: 70px;
+}
+.menu-bar{
+    display: none;
+}
+/* RWD */
+@media screen and (max-width:480px){
+    /* .navbar{
+        width: 100%;
+        justify-content: unset;
+    } */
+    .navlinks {
+        display: none;
+
+    }
+    .menu-bar{
+        display: block;
+    }
+    header{
+       flex-wrap: wrap;
+       padding: 20px 30px;
+
+    }
+    .text{
+        width: 100%;
+    }
+    .btn{
+        margin-bottom: 20px;
+    }
+    
+}

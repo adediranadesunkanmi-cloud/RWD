@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsiveness</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        h1{
+            color: white;
+        }
+        .responsiveness{
+            width: 200px;
+            height: 200px;
+            background-color: blue;
+            /* padding: 200px; */
+        }
+        /* RWD */
+        @media screen and (max-width: 480px)     {
+          .responsiveness{
+            width: 100%;
+            background-color: black;
+          }
+        }
+    </style>
+</head>
+<body style="border: 1px solid red;">
+    <div class="responsiveness">
+<!-- <h1>WELCOME RESPONSIVENESS</h1> -->
+    </div>
+</body>
+</html>
